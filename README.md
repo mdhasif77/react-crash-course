@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+# React Crash Course: From Zero to Hero
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Learn React from scratch and build your first application step by step in this course.
+This repository contains the source code for the "React Crash Course: From Zero to Hero" course.
 
-## Available Scripts
+## Download the code source
 
-In the project directory, you can run:
+### a) Download code source for final application
 
-### `npm start`
+1. Open repository main [page](https://github.com/dvasyliev/react-crash-course).
 
-Runs the app in the development mode.\
+2. Click on the green "Code" button to open a list and then click on the "Download ZIP" button to download a source code.
+
+<img width="472" alt="Screenshot 2024-06-25 at 17 34 44" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/5e67c693-39fd-4262-b0ff-7aa81f439642">
+
+### b) Download code sources for specific lesson
+
+1. Open [commits](https://github.com/dvasyliev/react-crash-course/commits/main/) page.
+
+2. Click on the "code" icon near the lesson you are interested.
+
+<img width="1319" alt="Screenshot 2024-06-25 at 17 48 06" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/53caf0fe-7d61-4c22-b10f-33b8f1cb5512">
+
+3. You will be redirected to the specific source code page for this lesson.
+
+4. Click on the green "Code" button to open a list and then click on the "Download ZIP" button to download a source code.
+
+<img width="472" alt="Screenshot 2024-06-25 at 17 34 44" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/5e67c693-39fd-4262-b0ff-7aa81f439642">
+
+## Open project in the VS code (code editor)
+
+Open the archive on your computer, open VS code (code editor) and cick "File" -> "Open Folder" -> Choose project folder => "Open".
+
+<img width="470" alt="Screenshot 2024-06-25 at 17 40 31" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/ec7661e5-d8e7-409f-a935-5a55335553e9">
+
+## Start application
+
+### 1. Install dependencies
+
+Run the `npm install` command to install all the libraries needed to run the application.
+
+### 2. Run application
+
+Run the `npm start` command in terminal to start the application.
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The page will reload when you make changes.
