@@ -1,4 +1,9 @@
-export function ProductCard(props) {
+export function ProductCard({
+  product, 
+  backgroundColor = "slategray",
+  OnPurchase,
+  ...restprops}) {
+
   return (
     <article
       style={{
@@ -7,22 +12,23 @@ export function ProductCard(props) {
         borderRadius: "8px",
         padding: "16px",
         textAlign: "center",
+        backgroundColor
       }}
     >
-      <h2>{props.product.title}</h2>
+      <h2>{product.title}</h2>
       <img
-        src={props.product.imageSrc}
-        alt={props.product.title}
-        width="128px"
-        height="128px"
+        src={product.imageSrc}
+        alt={product.title}
+        {...restprops}
       />
       <p>Specification:</p>
       <ul style={{ listStyle: "none", padding: 0 }}>
-        <li>{props.product.specification[0]}</li>
-        <li>{props.product.specification[1]}</li>
-        <li>{props.product.specification[2]}</li>
+        <li>{product.specification[0]}</li>
+        <li>{product.specification[1]}</li>
+        <li>{product.specification[2]}</li>
       </ul>
-      <button>Buy (From ${props.product.price})</button>
+      <button onClick={() => OnPurchase(product)}>
+        Buy (From ${product.price})</button>
     </article>
   );
 }
