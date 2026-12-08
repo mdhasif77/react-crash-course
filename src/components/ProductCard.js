@@ -1,34 +1,52 @@
 export function ProductCard({
-  product, 
-  backgroundColor = "slategray",
-  OnPurchase,
-  ...restprops}) {
-
+  product,
+  background = "slategray",
+  onPurchase
+}) {
   return (
     <article
       style={{
+        background,
         width: "100%",
         border: "1px solid white",
         borderRadius: "8px",
         padding: "16px",
         textAlign: "center",
-        backgroundColor
       }}
     >
       <h2>{product.title}</h2>
-      <img
-        src={product.imageSrc}
-        alt={product.title}
-        {...restprops}
+      <img 
+      src={product.imageSrc} 
+      alt={product.title} 
+      width={"128px"}
+      height={"128px"}
       />
       <p>Specification:</p>
       <ul style={{ listStyle: "none", padding: 0 }}>
-        <li>{product.specification[0]}</li>
-        <li>{product.specification[1]}</li>
-        <li>{product.specification[2]}</li>
+        {product.specification.map((spec, index) => (
+          <li key={index}>{spec}</li>
+        ))} 
       </ul>
-      <button onClick={() => OnPurchase(product)}>
-        Buy (From ${product.price})</button>
+      <Status stockCount={product.stockCount} />
+      {product.stockCount > 0 && (
+        <button onClick={() => onPurchase(product)}>
+        Buy (From ${product.price})
+      </button>
+      )}
     </article>
   );
+}
+
+function Status({ stockCount }) {
+  const notAvailableTemplate = (
+    <p style={{ fontSize: "14px", color: "lightsalmon" }}>Not available</p>
+  );
+
+  const availableTemplate = (
+    <p style={{ fontSize: "14px", color: "lightgreen" }}>
+      {stockCount} items available
+    </p>
+  );
+
+  return stockCount === 0 ? notAvailableTemplate : availableTemplate;
 }
